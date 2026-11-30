@@ -6271,7 +6271,7 @@
     },
     {
       "number": "1028",
-      "system_status": 2,
+      "system_status": 3,
       "is_selling": true,
       "id": 34866,
       "building": "Maxima паркінг",
@@ -6910,7 +6910,7 @@
     },
     {
       "number": "1098",
-      "system_status": 3,
+      "system_status": 4,
       "is_selling": true,
       "id": 34937,
       "building": "Maxima паркінг",
@@ -6919,7 +6919,7 @@
     },
     {
       "number": "1099",
-      "system_status": 3,
+      "system_status": 4,
       "is_selling": true,
       "id": 34938,
       "building": "Maxima паркінг",
