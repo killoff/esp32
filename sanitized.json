@@ -5281,7 +5281,7 @@
     },
     {
       "number": "87",
-      "system_status": 1,
+      "system_status": 2,
       "is_selling": false,
       "id": 29130,
       "building": "Maxima паркінг",
@@ -6847,7 +6847,7 @@
     },
     {
       "number": "1091",
-      "system_status": 1,
+      "system_status": 2,
       "is_selling": true,
       "id": 34930,
       "building": "Maxima паркінг",
@@ -6856,7 +6856,7 @@
     },
     {
       "number": "1092",
-      "system_status": 1,
+      "system_status": 2,
       "is_selling": true,
       "id": 34931,
       "building": "Maxima паркінг",
@@ -6865,7 +6865,7 @@
     },
     {
       "number": "1093",
-      "system_status": 1,
+      "system_status": 2,
       "is_selling": true,
       "id": 34932,
       "building": "Maxima паркінг",
