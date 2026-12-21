@@ -4751,7 +4751,7 @@
     {
       "number": "18",
       "system_status": 2,
-      "is_selling": false,
+      "is_selling": true,
       "id": 29071,
       "building": "Maxima паркінг",
       "section": "Паркінг",
